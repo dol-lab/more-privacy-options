@@ -20,7 +20,7 @@ msgid ""
 "Settings->Reading->Visibility: Network Users, Blog Members, or Admins Only. "
 "Network Settings->Network Visibility Selector: All Blogs Visible to Network "
 "Users Only or Visibility managed per blog as default."
-msgstr ""
+msgstr "Ergänzt ein WordPress-Multisite-Netzwerk um weitere Sichtbarkeitsoptionen. Einstellungen->Lesen->Sichtbarkeit: Netzwerk-Nutzer*innen, Blog-Mitglieder oder nur Admins. Netzwerk-Einstellungen->Netzwerk-Sichtbarkeit: alle Blogs nur für Netzwerk-Nutzer*innen sichtbar oder Sichtbarkeit je Blog verwaltet (Standard)."
 
 #: includes/class-ds-more-privacy-hooks.php:32
 msgid "Added by the plugin 'More Privacy Options'."
@@ -28,11 +28,11 @@ msgstr "Vom 'More Privacy Options'-Plugin hinzugefügt."
 
 #: includes/class-ds-more-privacy-options.php:115
 msgid "Blog Admins"
-msgstr "Blog Administratoren"
+msgstr "Blog-Admins"
 
 #: includes/class-ds-more-privacy-options.php:109
 msgid "Blog users"
-msgstr "Blog Nutzer*innen"
+msgstr "Blog-Nutzer*innen"
 
 #. Author of the plugin
 msgid "D. Sader"
@@ -40,7 +40,7 @@ msgstr "D. Sader"
 
 #: includes/class-ds-more-privacy-hooks.php:544
 msgid "Default privacy"
-msgstr "Standard Sichtbarkeit"
+msgstr "Standard-Sichtbarkeit"
 
 #: includes/class-ds-more-privacy-hooks.php:326
 msgid "Disable this type of emails in Network admin: "
@@ -61,12 +61,12 @@ msgstr ""
 #. Name of the plugin
 #: includes/class-ds-more-privacy-hooks.php:397
 msgid "More Privacy Options"
-msgstr "Mehr Privatsphäre Optionen"
+msgstr "More Privacy Options"
 
 #: includes/class-ds-more-privacy-hooks.php:285
 msgid ""
 "More Privacy Options is a plugin just for multisites, please deactivate it."
-msgstr "Mehr Privatsphäre Optionen eignet sich nur für Netzwerkinstallationen."
+msgstr "More Privacy Options funktioniert nur in Multisite-Netzwerken. Bitte deaktiviere es."
 
 #: includes/class-ds-more-privacy-options.php:103
 msgid "Network users"
@@ -74,17 +74,15 @@ msgstr "Netzwerk-Nutzer*innen"
 
 #: includes/class-ds-more-privacy-hooks.php:515
 msgid "Network Visibility"
-msgstr "Netzwerk Sichtbarkeit"
+msgstr "Netzwerk-Sichtbarkeit"
 
 #: includes/class-ds-more-privacy-hooks.php:582
 msgid "Notify super-admin"
-msgstr "Benachrichtige den Super-Admin."
+msgstr "Super-Admin benachrichtigen"
 
 #: includes/class-ds-more-privacy-hooks.php:583
 msgid "Send emails about blog-privacy changes to super-admin."
-msgstr ""
-"Benachrichtige den Super-Admin über Sichtbarkeitsveränderungen in Blogs (via."
-" E-Mail)."
+msgstr "Super-Admin per E-Mail über Änderungen der Blog-Sichtbarkeit informieren."
 
 #: includes/class-ds-more-privacy-hooks.php:328
 msgid "Sent by More Privacy Options plugin."
@@ -100,18 +98,16 @@ msgstr "Mitgliedschaft bei der Seite"
 
 #: includes/class-ds-more-privacy-hooks.php:545
 msgid "Sites are only visible to registered users of this network."
-msgstr "Seiten sind nur für registrierte Mitglieder dieses Netzwerks sichtbar."
+msgstr "Seiten sind nur für registrierte Nutzer*innen dieses Netzwerks sichtbar."
 
 #: includes/class-ds-more-privacy-hooks.php:639
 msgid ""
 "Something went wrong saving network visibility options. Please try again."
-msgstr ""
-"Beim Speichern der Sichtbarkeits-Optionen für das Netzwerk ist ein Fehler "
-"aufgetreten. Versuchs nochmal."
+msgstr "Beim Speichern der Sichtbarkeits-Optionen für das Netzwerk ist ein Fehler aufgetreten. Bitte versuche es noch einmal."
 
 #: includes/class-ds-more-privacy-hooks.php:512
 msgid "Something went wrong saving privacy options."
-msgstr "Beim Speichern der Privatsphäreoptionen ist ein Fehler aufgetreten."
+msgstr "Beim Speichern der Sichtbarkeits-Optionen ist ein Fehler aufgetreten."
 
 #: includes/class-ds-more-privacy-hooks.php:249
 msgid "To become a member of this site, contact"
@@ -128,7 +124,7 @@ msgstr ""
 
 #: includes/class-ds-more-privacy-options.php:114
 msgid "Visible only to administrators of this site."
-msgstr "Nur für Administratoren dieser Seite sichtbar."
+msgstr "Nur für Admins dieser Seite sichtbar."
 
 #: includes/class-ds-more-privacy-options.php:102
 msgid "Visible only to registered users of this network."
@@ -136,7 +132,7 @@ msgstr "Nur für registrierte Nutzer*innen des Netzwerks sichtbar."
 
 #: includes/class-ds-more-privacy-options.php:108
 msgid "Visible only to registered users of this site."
-msgstr "Nur für registrierte Nutzer dieser Seite sichtbar."
+msgstr "Nur für registrierte Nutzer*innen dieser Seite sichtbar."
 
 #: includes/class-ds-more-privacy-options.php:90
 msgid "Visible to the World. Allow search engines to index this site."
@@ -145,12 +141,11 @@ msgstr "Sichtbar für die Welt. Suchmaschinen können die Seite indizieren."
 #: includes/class-ds-more-privacy-options.php:96
 msgid ""
 "Visible to the World. Discourage search engines from indexing this site."
-msgstr ""
-"Sichtbar für die Welt. Suchmaschinen (sollen) diese Seite nicht indizieren."
+msgstr "Für alle sichtbar. Suchmaschinen sollen diese Seite nicht indizieren."
 
 #: includes/class-ds-more-privacy-options.php:139
 msgid "We don't have a description for the given privacy id."
-msgstr "Es gibt für die angegebene Privatsphären-id keine Beschreibung."
+msgstr "Für die angegebene Sichtbarkeits-ID gibt es keine Beschreibung."
 
 #: includes/class-ds-more-privacy-options.php:91
 msgid "World"
@@ -158,7 +153,7 @@ msgstr "Welt"
 
 #: includes/class-ds-more-privacy-options.php:97
 msgid "World, discourage search engines"
-msgstr "Welt, die Seite soll nicht von Suchmaschinen gefunden werden."
+msgstr "Welt, ohne Suchmaschinen"
 
 #. translators: %s: URL of the site.
 #: includes/class-ds-more-privacy-hooks.php
